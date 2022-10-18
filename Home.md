@@ -11,4 +11,4 @@ Lorum ipsum
 
 ## Languages Overview
 
-Lorum ipsum
+Lorum ipsum, lorum ipsum.
