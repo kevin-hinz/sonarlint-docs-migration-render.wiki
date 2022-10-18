@@ -13,14 +13,14 @@
   - [Offline Installation](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Offline-Installation)
 </details>
 <!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup">Advanced Setup</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup-Overview">Advanced Setup</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup-Overview)
 
    - [OTHER](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup-OTHER)
 </details>
 <!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide">User Guide | Features</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Overview">User Guide | Features</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Overview)
 
@@ -37,7 +37,7 @@
    - [FEATURE 5](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-FEATURE-5)
 </details>
 <!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Troubleshooting">Troubleshooting</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Troubleshooting-Overview">Troubleshooting</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Troubleshooting-Overview)
 </details>
@@ -47,7 +47,7 @@
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Overview)
 </details>
 <!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution">Contribution</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution-Overview">Contribution</a></summary>
 
   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution-Overview)
 
@@ -56,7 +56,7 @@
    - [Community Forum](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution-Community-Forum)
 </details>
 <!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/License">License</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/License-Overview">License</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/License-Overview)
 </details>
