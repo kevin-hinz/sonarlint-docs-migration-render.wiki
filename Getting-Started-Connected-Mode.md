@@ -1,6 +1,6 @@
 ## HEADING 1
 
-Lorum ipsum Lorum ipsum
+Lorum ipsum Lorum ipsum Lorum ipsum
 
 ## HEADING 2
 
