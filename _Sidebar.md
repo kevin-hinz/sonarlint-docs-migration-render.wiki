@@ -42,7 +42,7 @@
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Troubleshooting-Overview)
 </details>
 <!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions">Previous Versions</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Overview">Previous Versions</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Overview)
 </details>
