@@ -7,7 +7,7 @@ Lorum ipsum
 
 ## Using SonarLint
 
-Lorum ipsum
+BE CERTAIN THAT THIS TALKS ABOUT ANALYSIS
 
 ## Languages Overview
 

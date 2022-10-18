@@ -4,81 +4,21 @@ SLUG: getting-started-installation
 Select the tab (collapsable box) below corresponding to your IDE:
 
 [[collapse]]
-| ## Eclipse
-|
-| **Note:** some note
-| 
-| Some title:
-|
-|```
-| some code
-|   some more code
-|   some more code
-|   some more code
-|   some more code
-|
-|
-| some more code
-| ```
+## Eclipse
 
-Next content
+PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-| ## IntelliJ
-|
-| **Note:** some note
-| 
-| Some title:
-|
-|```
-| some code
-|   some more code
-|   some more code
-|   some more code
-|   some more code
-|
-|
-| some more code
-| ```
+## IntelliJ
 
-Next content
+PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-| ## Visual Studio
-|
-| **Note:** some note
-| 
-| Some title:
-|
-|```
-| some code
-|   some more code
-|   some more code
-|   some more code
-|   some more code
-|
-|
-| some more code
-| ```
+## Visual Studio 
 
-Next content
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-| ## Visual Studio Code
-|
-| **Note:** some note
-| 
-| Some title:
-|
-|```
-| some code
-|   some more code
-|   some more code
-|   some more code
-|   some more code
-|
-|
-| some more code
-| ```
+## Visual Studio Code
 
-Next content
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

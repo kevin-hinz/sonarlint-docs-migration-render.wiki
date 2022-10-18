@@ -1,22 +1,26 @@
 Page Item: Troubleshooting
-SLUG: troubleshooting-overview 
+SLUG: troubleshooting 
 
 ## HEADING 1
 
-Lorum ipsum
+CONTENT CAN BE FED BY INPUT FROM THE COMMUNITY FORUM AND/OR REFERENCE TO THE COMMUNITY
 
-# Eclipse
+[[collapse]]
+## Eclipse
 
-Lorum ipsum
+PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# IntelliJ
+[[collapse]]
+## IntelliJ
 
-Lorum ipsum
+PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# Visual Studio 
+[[collapse]]
+## Visual Studio 
 
-Lorum ipsum
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# Visual Studio Code
+[[collapse]]
+## Visual Studio Code
 
-Lorum ipsum
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

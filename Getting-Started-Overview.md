@@ -1,5 +1,5 @@
 Page Item: Getting Started
-SLUG: getting-started-overview
+SLUG: getting-started
 
 ## HEADING 1
 

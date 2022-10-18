@@ -1,5 +1,5 @@
-Page Item: Contribution
-SLUG: contribution-overview 
+Page Item: Using SonarLint
+SLUG: using-sonarlint
 
 ## HEADING 1
 

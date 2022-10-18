@@ -1,22 +1,26 @@
 Page Item: License
-SLUG: license-overview
+SLUG: license
 
 ## HEADING 1
 
 Lorum ipsum
 
-# Eclipse
+[[collapse]]
+## Eclipse
 
-Lorum ipsum
+PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# IntelliJ
+[[collapse]]
+## IntelliJ
 
-Lorum ipsum
+PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# Visual Studio 
+[[collapse]]
+## Visual Studio 
 
-Lorum ipsum
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# Visual Studio Code
+[[collapse]]
+## Visual Studio Code
 
-Lorum ipsumx
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

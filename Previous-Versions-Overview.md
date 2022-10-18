@@ -1,22 +1,26 @@
 Page Item: Previous Versions
-SLUG: previous-versions-overview
+SLUG: previous-versions
 
 ## HEADING 1
 
-Lorum ipsum
+REVIEW CONTENT HERE TO SEE IF IT IS STILL TOP-LEVEL OR MORE INTEGRATED
 
-# Eclipse
+[[collapse]]
+## Eclipse
 
-Lorum ipsum
+PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# IntelliJ
+[[collapse]]
+## IntelliJ
 
-Lorum ipsum
+PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# Visual Studio 
+[[collapse]]
+## Visual Studio 
 
-Lorum ipsum
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-# Visual Studio Code
+[[collapse]]
+## Visual Studio Code
 
-Lorum ipsumx
+PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

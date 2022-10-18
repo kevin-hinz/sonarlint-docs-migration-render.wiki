@@ -1,5 +1,5 @@
 #### [Home](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki)
-<!--- PAGES --->
+<!--- GETTING STARTED--->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview">Getting Started</a></summary>
  
   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview)
@@ -8,54 +8,48 @@
 
   - [Installation](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Installation)
 
-  - [Connected Mode](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Connected-Mode)
-
   - [Offline Installation](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Offline-Installation)
 </details>
-<!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup-Overview">Advanced Setup</a></summary>
+<!--- WORKING IN A TEAM --->
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Overview">Working In A Team</a></summary>
 
-   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup-Overview)
+   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Overview)
 
-   - [OTHER](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup-OTHER)
+   - [Connected Mode](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Connected-Mode)
+
+   - [Branch Awareness](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Branch-Awareness)
 </details>
-<!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Overview">User Guide | Features</a></summary>
+<!--- USING SONARLINT --->
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Overview">Using SonarLint</a></summary>
 
-   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Overview)
+   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Overview)
 
-   - [Branch Awareness](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Branch-Awareness)
+   - [Finding Issues](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Finding-Issues)
 
-   - [Security Hotspots](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Security-Hotspots)
+   - [Scan My Project](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Scan-My-Project)
 
-   - [Taint Vulnerabilities](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Taint-Vulnerabilities)
+   - [Security Hotspots](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Security-Hotspots)
 
-   - [Quickfix](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-Quickfix)
+   - [Taint Vulnerabilities](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Taint-Vulnerabilities)
 
-   - [FEATURE 4](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-FEATURE-4)
-
-   - [FEATURE 5](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/User-Guide-FEATURE-5)
+   - [Quickfix](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Quickfix)
 </details>
-<!--- PAGES --->
+<!--- TROUBLESHOOTING --->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Troubleshooting-Overview">Troubleshooting</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Troubleshooting-Overview)
 </details>
-<!--- PAGES --->
+<!--- PREVIOUS VERSIONS --->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Overview">Previous Versions</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Overview)
 </details>
-<!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution-Overview">Contribution</a></summary>
+<!--- CONTRIBUTING--->
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contributing-Overview">Contribution</a></summary>
 
-  - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution-Overview)
-
-   - [Questions & Feedback](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution-Questions-and-Feedback)
-
-   - [Community Forum](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contribution-Community-Forum)
+  - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contributing-Overview)
 </details>
-<!--- PAGES --->
+<!--- LICENSE --->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/License-Overview">License</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/License-Overview)
