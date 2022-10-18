@@ -1,3 +1,6 @@
+Page Item: Installation
+SLUG: getting-started-installation
+
 Select the tab (collapsable box) below corresponding to your IDE:
 
 [[collapse]]

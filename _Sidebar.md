@@ -1,6 +1,6 @@
 #### [Home](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki)
 <!--- PAGES --->
-<details><summary>Getting Started</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview">Getting Started</a></summary>
  
   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview)
 
@@ -13,7 +13,7 @@
   - [Offline Installation](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Offline-Installation)
 </details>
 <!--- PAGES --->
-<details><summary>Advanced Setup</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup">Advanced Setup</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Advanced-Setup-Overview)
 

@@ -1,3 +1,6 @@
+Page Item: Connected Mode
+SLUG: getting-started-connected-mode
+
 ## HEADING 1
 
 Lorum ipsum

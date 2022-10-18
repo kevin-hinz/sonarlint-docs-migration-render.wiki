@@ -1,3 +1,6 @@
+Page Item: Offline Installation
+SLUG: getting-started-offline-installation
+
 ## HEADING 1
 
 Lorum ipsum
