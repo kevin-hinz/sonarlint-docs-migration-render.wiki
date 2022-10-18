@@ -1,6 +1,6 @@
 #### [Home](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki)
 <!--- PAGES --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started">Getting Started</a></summary>
+<details><summary>Getting Started</a></summary>
  
   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview)
 
