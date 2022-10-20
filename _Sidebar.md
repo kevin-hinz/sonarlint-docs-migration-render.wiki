@@ -9,6 +9,8 @@
   - [Installation](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Installation)
 
   - [Offline Installation](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Offline-Installation)
+
+  - [Running an Analysis](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Running-An-Analysis)
 </details>
 <!--- WORKING IN A TEAM --->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Overview">Working In A Team</a></summary>
@@ -43,6 +45,14 @@
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Overview">Previous Versions</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Overview)
+
+   - [Eclipse](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Eclipse)
+
+   - [IntelliJ](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-IntelliJ)
+
+   - [Visual Studio](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Visual-Studio)
+
+   - [Visual Studio Code](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Visual-Studio-Code)
 </details>
 <!--- CONTRIBUTING--->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contributing-Overview">Contribution</a></summary>

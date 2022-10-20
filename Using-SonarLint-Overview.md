@@ -1,5 +1,5 @@
 Page Item: Using SonarLint
-SLUG: using-sonarlint
+SLUG: using-sonarlint-overview
 
 ## HEADING 1
 
