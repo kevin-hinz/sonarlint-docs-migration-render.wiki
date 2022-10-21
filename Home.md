@@ -35,7 +35,20 @@ PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-- (for Java, JavaScript, PHP, Python and HTML)
+## Supported languages
+
+SonarLint for IntelliJ provides out of the box support for the following languages:
+
+* Java
+* JavaScript/TypeScript
+* Kotlin
+* PHP
+* Python
+* Ruby
+* HTML
+* XML
+
+More languages can be supported by [binding your project to SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud)
 
 [[tabbed]]
 ## Visual Studio 
