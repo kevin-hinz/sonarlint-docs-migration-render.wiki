@@ -19,30 +19,43 @@ Make sure that you follow our [code style](https://github.com/SonarSource/sonar-
 
 ## Community Forum
 
-Eclipse
+### Eclipse
 
-IntelliJ
+### IntelliJ
 
-Visual Studio
+There is a dedicated channel where you can get help for SonarLint: https://community.sonarsource.com/c/help/sl/
 
-Visual Studio Code
+Before creating a new topic, please check if your question has already been answered.
+
+When creating a new topic, please describe your issue with a maximum of details. Please provide if possible:
+
+* IDE flavor/version/OS. Example: IntelliJ Community Edition 2020.3 on MacOSX:
+* SonarLint version:
+* Are you using connected mode? Y/N:
+* If you are using Connected Mode, what is the SonarQube server version (or say if it is SonarCloud):
+* If you are using Connected Mode, what are the installed analyzers? You can easily get a list by opening `https://<SQ server>/api/plugins/installed` in a web browser:
+* The full stacktrace of the error. See previous section to enable verbose output:
+
+### Visual Studio
+
+### Visual Studio Code
 
 ## Questions and Feedback
 
-Eclipse
+### Eclipse
 
-IntelliJ
+### IntelliJ
 
-Visual Studio
+### Visual Studio
 
-Visual Studio Code
+### Visual Studio Code
 
 ## Contact Us(?)
 
-Eclipse
+### Eclipse
 
-IntelliJ
+### IntelliJ
 
-Visual Studio
+### Visual Studio
 
-Visual Studio Code
+### Visual Studio Code

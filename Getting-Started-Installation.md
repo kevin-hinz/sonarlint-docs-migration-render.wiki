@@ -13,17 +13,21 @@ PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-The easiest way to install the SonarLint plugin is to search the marketplace from the IDE.
+You can install SonarLint from the [JetBrains Plugin Repository](https://plugins.jetbrains.com/plugin/7973-sonarlint), directly available in the IDE preferences.
 
-Go to `File` > `Settings`:
+Node.js >= 8.x is required to perform JavaScript or TypeScript analysis.
+
+Search the marketplace from the IntelliJ IDE.
+
+Go to **File** > **Settings**:
 
    ![File Settings](images/getting-started/file_settings_menu.png "File Settings")
 
-Then select the `Plugins` > `Marketplace` tab:
+Then select the **Plugins** > **Marketplace** tab:
 
    ![Install SonarLint](images/getting-started/install_sonarlint.png "Install SonarLint")
 
-Then click `OK` and restart the IDE to finalize the installation.
+Then click **OK** and restart the IDE to finalize the installation.
 
 You can now enjoy SonarLint!
 

@@ -6,17 +6,32 @@ SLUG: troubleshooting
 CONTENT CAN BE FED BY INPUT FROM THE COMMUNITY FORUM AND/OR REFERENCE TO THE COMMUNITY
 
 [[collapse]]
-## Eclipse
+# Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-## IntelliJ
+# IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
+## How to get SonarLint for IntelliJ logs?
+
+1. Open the _SonarLint_ tool window (`View` > `Tool Windows` > `SonarLint`).
+2. Enable `Verbose output` and `Analysis logs` options in the tool window settings.
+
+   ![Logs](images/logs.png "Logs")
+
+3. Find the logs in the `Log` tab of the tool window.
+
+## I have configured some SonarScanner properties. Are they applied to SonarLint?
+
+No. Scanner properties you may have defined in `sonar-project.properties`, `pom.xml`, ... (like `sonar.sources`, `sonar.projectBasedir`, ...) only make sense in the command line SonarScanner context.
+SonarLint tries to use IDE metadata to avoid other configurations. 
+If you want to share some configuration between SonarScanners and SonarLint, like exclusions or some analyzer properties, it is best to use Connected Mode and set the configuration in the SonarQube or SonarCloud UI.
+
 [[collapse]]
-## Visual Studio 
+# Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
@@ -52,6 +67,6 @@ Reproducer files in SonarLint 4.27
 
 
 [[collapse]]
-## Visual Studio Code
+# Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
