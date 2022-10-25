@@ -8,7 +8,7 @@ SonarLint is an IDE extension that helps you detect and fix quality issues as yo
 
 You can install SonarLint directly from your IDE Marketplace and it will detect new bugs and quality issues as you code. SonarLint is available for [Eclipse](https://github.com/SonarSource/sonarlint-eclipse), [IntelliJ](https://plugins.jetbrains.com/plugin/7973-sonarlint), [Visual Studio](https://github.com/SonarSource/sonarlint-visualstudio), and [Visual Studio Code](https://github.com/SonarSource/sonarlint-vscode). The languages which are supported vary between IDEs. _Please see individual descriptions for more detail_.
 
-SonarLint can be linked to SonarQube or SonarCloud instances using Connected Mode to provide additional features. _MORE TEXT IS NEEDED HERE_ _mention IDE specificity per language and see section for detail. For Java, JavaScript, PHP, Python and HTML work out of the box and settings can be configured for CFamily languages. Create list for better explaination._
+SonarLint can be linked to SonarQube or SonarCloud instances using Connected Mode to provide additional features. _MORE TEXT IS NEEDED HERE_ _mention IDE specificity per language and see section for detail. For Java, JavaScript, PHP, Python and HTML work out of the box and settings can be configured for CFamily languages. Create list for better explaination._ _FOR EXAMPLE, SonarLint in VS Code supports analysis of C, C++, HTML, Java, JavaScript, PHP, Python and TypeScript._
 
 ## Using SonarLint
 

@@ -14,6 +14,8 @@ Lorum ipsum
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
+For offline installation and older versions see the update site archive at https://binaries.sonarsource.com/SonarLint-for-Eclipse/releases/
+
 ## Offline installation using the Eclipse _Install New Software_ wizard
 
 If you can't perform an online installation, you can use a SonarLint repository archive.

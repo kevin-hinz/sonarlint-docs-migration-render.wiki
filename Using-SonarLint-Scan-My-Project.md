@@ -1,4 +1,5 @@
 Page Item: Scan My Project
+
 SLUG: using-sonarlint-scan-my-project
 
 ## HEADING 1
@@ -6,21 +7,21 @@ SLUG: using-sonarlint-scan-my-project
 Lorum ipsum
 
 [[collapse]]
-## Eclipse
+# Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-## IntelliJ
+# IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-## Visual Studio 
+# Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-## Visual Studio Code
+# Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

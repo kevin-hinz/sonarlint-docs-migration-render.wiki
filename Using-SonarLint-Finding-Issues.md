@@ -6,17 +6,17 @@ SLUG: using-sonarlint-finding-issues
 Lorum ipsum
 
 [[collapse]]
-## Eclipse
+# Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-## IntelliJ
+# IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-## Visual Studio 
+# Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
@@ -82,6 +82,22 @@ It is not always possible to navigate to a location in the code e.g. because the
 
 
 [[collapse]]
-## Visual Studio Code
+ # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
+
+## Static Analysis Rules
+
+Out of the box, SonarLint automatically checks your code against the following rules:
+
+- [JavaScript rules](https://rules.sonarsource.com/javascript)
+- [TypeScript rules](https://rules.sonarsource.com/typescript)
+- [C rules](https://rules.sonarsource.com/c)
+- [C++ rules](https://rules.sonarsource.com/cpp)
+- [Python rules](https://rules.sonarsource.com/python)
+- [Java rules](https://rules.sonarsource.com/java)
+- [HTML rules](https://rules.sonarsource.com/html)
+- [PHP rules](https://rules.sonarsource.com/php)
+- [Secrets rules](https://rules.sonarsource.com/secrets)
+
+The full list of available rules is visible in the "SonarLint Rules" view in the explorer, where you can activate and deactivate rules to match your conventions. SonarLint will also show a code action on each issue to quickly deactivate the corresponding rule.

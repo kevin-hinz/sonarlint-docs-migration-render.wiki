@@ -178,3 +178,13 @@ Select the **Extensions** icon in the Activity Bar and search for `SonarLint`:
 Next, select **Install**. SonarLint should start right away after the installation is complete.
 
 You can now enjoy SonarLint!
+
+## How it works
+
+Simply open any source file, start coding, and you will start seeing issues reported by SonarLint. Issues are highlighted in your code, and also listed in the 'Problems' panel.
+
+![sonarlint on-the-fly](images/sonarlint-vscode.gif)
+
+You can access the detailed rule description directly from your editor, using the provided contextual menu.
+
+![rule description](images/sonarlint-rule-description.gif)

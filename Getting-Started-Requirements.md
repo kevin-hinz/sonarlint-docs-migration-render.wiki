@@ -96,3 +96,74 @@ This page will be updated as the minimum required Node.js version changes.
 ## Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
+
+The SonarLint language server needs a Java Runtime (JRE) 11+.
+
+On the following platforms, SonarLint comes with its own Java runtime:
+- Windows x86-64
+- Linux x86-64
+- macOS x86-64 (Intel Macs) and arm-64 (Apple Silicon Macs)
+
+On other platforms and if a Java runtime is already installed on your computer, SonarLint should automatically find and use it. Here is how SonarLint will search for an installed JRE (in priority order):
+
+1. the `sonarlint.ls.javaHome` variable in VS Code settings if set. For instance:
+
+    {
+        "sonarlint.ls.javaHome": "C:\\Program Files\\Java\\jre-11.0.11"
+    }
+2. embedded JRE for platform-specific installations
+3. the value of the `JDK_HOME` environment variable if set
+4. the value of the `JAVA_HOME` environment variable if set
+5. on Windows the registry is queried
+6. if a JRE is still not found then:
+   1. the `PATH` is scanned for `javac`
+   2. on macOS, the parent directory of `javac` is checked for a `java_home` binary. If that binary exists then it is executed and the result is used
+   3. the grandparent directory of `javac` is used. This is similar to `$(dirname $(dirname $(readlink $(which javac))))`
+
+SonarLint then uses the first JRE found in these steps to check its version.
+
+If a suitable JRE cannot be found at those places, SonarLint will ask for your permission to download and manage its own version.
+
+### JS/TS analysis specific requirements
+
+To analyze JavaScript and TypeScript code, SonarLint requires Node.js executable. The minimal supported version is `14.17.0` for standalone analysis or Connected Mode with SonarCloud. For Connected Mode with SonarQube, it depends on the version of the JS/TS analyzer on your SonarQube server. SonarLint will attempt to automatically locate node, or you can force the location using:
+
+```json
+    {
+        "sonarlint.pathToNodeExecutable": "/home/yourname/.nvm/versions/node/v14.17.0/bin/node"
+    }
+```
+
+Analysis of TypeScript in Connected Mode with SonarQube requires the server to use version 8.1 or above.
+
+### C and C++ analysis specific requirements
+
+To analyze C and C++ code, SonarLint requires [compile commands json file](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis):
+
+```json
+    {
+        "sonarlint.pathToCompileCommands": "/home/yourname/repos/proj/compile_commands.json"
+    }
+```
+
+Note: if you are using Microsoft compiler, the environment should be ready to build the code. For example, by launching VS Code from your Visual Studio Command Prompt
+
+### Java analysis specific requirements
+
+To enable the support for Java analysis, you need the [Language support for Java](https://marketplace.visualstudio.com/items?itemName=redhat.java) VSCode extension (version 0.56.0 or higher). You also need to be in [standard mode](https://code.visualstudio.com/docs/java/java-project#_lightweight-mode).
+
+### Apex analysis specific requirements
+
+The support for Apex analysis is only available together with SonarQube Enterprise Edition or SonarCloud (see Connected Mode below). You also need the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode) VSCode extension.
+
+### PL/SQL analysis specific requirements
+
+The support for PL/SQL analysis is only available together with SonarQube Developer Edition or SonarCloud (see Connected Mode below). You also need the [Oracle Developer Tools for VSCode](https://marketplace.visualstudio.com/items?itemName=Oracle.oracledevtools) extension.
+
+### Injection vulnerabilities specific requirements
+
+Security vulnerabilities requiring taint engine analysis (taint vulnerabilities) are only available in Connected Mode because SonarLint pulls them from SonarQube or SonarCloud following a project analysis.
+
+To browse injection vulnerabilities in SonarLint for VSCode, establish [Connected Mode](https://github.com/SonarSource/sonarlint-vscode#connected-mode5) with your SonarQube Developer Edition (and above) or SonarCloud instance. Once a [Project Binding](https://github.com/SonarSource/sonarlint-vscode#project-binding) is configured, SonarLint will synchronize with the SonarQube or SonarCloud server to report the detected injection vulnerabilities.
+
+More information about security-related rules are available in the [SonarQube](https://docs.sonarqube.org/latest/user-guide/security-rules/) or [SonarCloud](https://docs.sonarcloud.io/digging-deeper/security-related-rules/) documentation.
