@@ -1,9 +1,10 @@
 Page Item: Eclipse
+
 SLUG: previous-versions-eclipse
 
-## HEADING 1
+## Installing older versions of SonarLint for Eclipse
 
-Lorum ipsum
+For offline installation and older versions see the update site archive at https://binaries.sonarsource.com/SonarLint-for-Eclipse/releases/.
 
 ## HEADING 2
 
