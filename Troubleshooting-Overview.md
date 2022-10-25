@@ -10,6 +10,33 @@ CONTENT CAN BE FED BY INPUT FROM THE COMMUNITY FORUM AND/OR REFERENCE TO THE COM
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
+## How to get SonarLint for Eclipse logs?
+
+1. Open the Eclipse `Console` view
+2. Open the SonarLint Console
+
+   ![Logs](images/debug/logs.png "Logs")
+
+3. Enable `Verbose output` and `Analysis logs`
+
+   ![Verbose Logs](images/debug/verbosity.png "Verbose Logs")
+
+4. Reproduce the issue (e.g. reopen the offending file)
+
+Sometimes errors are not in the SonarLint console, but could be directly in Eclipse error logs.
+
+1. Open Eclipse `Error Log` view
+2. Look for an error event related to SonarLint
+3. Open event details to get the stacktrace 
+
+   ![Error Logs](images/debug/error-logs.png "Error Logs")
+
+## I have configured some SonarScanner properties. Are they applied to SonarLint?
+
+No. Scanner properties you may have defined in `sonar-project.properties`, `pom.xml`, ... (like `sonar.sources`, `sonar.projectBasedir`, ...) only make sense in command line SonarScanner context.
+SonarLint tries to use IDE metadata to avoid other configuration. 
+If you want to share some configuration between SonarScanners and SonarLint, like exclusions, or some analyzer properties, the best way is to use connected mode and to set the configuration in the SonarQube or SonarCloud UI.
+
 [[collapse]]
 # IntelliJ
 

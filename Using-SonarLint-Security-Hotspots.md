@@ -10,6 +10,12 @@ Lorum ipsum
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
+**NOTE**: THE CONTENT FROM THE WIKI IS SUPER LIMITED AND SHOULD BE EXPANDED UPON IF POSSIBLE.
+
+Starting from SonarLint Eclipse 5.7, you can open a Security Hotspot to investigate from SonarQube.
+
+See SonarQube [documentation](https://docs.sonarqube.org/latest/user-guide/security-hotspots/) for more details.
+
 [[collapse]]
 ## IntelliJ
 

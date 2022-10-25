@@ -10,12 +10,40 @@ Lorum ipsum
 Lorum ipsum
 
 [[collapse]]
-## Eclipse
+# Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
+## Offline installation using the Eclipse _Install New Software_ wizard
+
+If you can't perform an online installation, you can use a SonarLint repository archive.
+
+1. Manually download the latest archive (.zip) of the SonarLint repository from https://binaries.sonarsource.com/?prefix=SonarLint-for-Eclipse/releases/
+
+2. Open _Install New Software_
+
+[[images/install/open_install_new_software_wizard.png|alt=Install new software]]
+
+3. Click on the _Add..._ button to add a new repository. Click on the _Archive..._ button to select the zip file you have downloaded. Give the repository a meaningful name.
+
+[[images/install/add_software_site.png|alt=Add Update Site]]
+[[images/install/add_software_site_archive.png|alt=Add Update Site Archive]]
+
+4. Select the just added repository, and tick the _SonarLint for Eclipse_ feature
+
+[[images/install/p2_install_offline.png|alt=Select feature offline]]
+
+5. Review the features about to be installed, and click _Finish_
+
+[[images/install/p2_install_confirm.png|alt=Confirm feature]]
+
+6. When requested, restart you IDE
+
+[[WARNINGBOX]] 
+When using this method, you will *not* be notified for new updates of SonarLint.
+
 [[collapse]]
-## IntelliJ
+# IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
@@ -64,11 +92,11 @@ You can hover on the highlight to get a short description of the issue.
 If you want to read a more detailed explanation of the issue, we provide context actions. One of them will open the detailed rule description.
 
 [[collapse]]
-## Visual Studio 
+# Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 [[collapse]]
-## Visual Studio Code
+# Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

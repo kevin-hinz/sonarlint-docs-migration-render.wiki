@@ -13,13 +13,13 @@
   - [Running an Analysis](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Running-An-Analysis)
 </details>
 <!--- WORKING IN A TEAM --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Overview">Working In A Team</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-Features-Overview">Team Features</a></summary>
 
-   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Overview)
+   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-Features-Overview)
 
-   - [Connected Mode](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Connected-Mode)
+   - [Connected Mode](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-Features-Connected-Mode)
 
-   - [Branch Awareness](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Working-In-A-Team-Branch-Awareness)
+   - [Branch Awareness](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-Features-Branch-Awareness)
 </details>
 <!--- USING SONARLINT --->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Overview">Using SonarLint</a></summary>
