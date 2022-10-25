@@ -168,3 +168,13 @@ PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
+
+The easiest way to install the SonarLint extension is to search the Visual Studio Code Marketplace, directly from the IDE. 
+
+Select the **Extensions** icon in the Activity Bar and search for `SonarLint`:
+
+   ![Extensions Tab](images/getting_started/extensions_tab.png "Extensions Tab")
+
+Next, select **Install**. SonarLint should start right away after the installation is complete.
+
+You can now enjoy SonarLint!

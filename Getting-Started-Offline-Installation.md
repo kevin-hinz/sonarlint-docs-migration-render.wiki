@@ -100,3 +100,11 @@ PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
+
+In case you want to install SonarLint offline, you need to first get access to SonarLint's VSIX file.
+
+You can download official versions on the Marketplace, or sometimes an ad-hoc version can be built mainly for debugging purposes when a user reports a bug on the Sonar Community forum.
+
+To install the extension, use the dedicated command `Extensions: Install from VSIX...` in the palette. Select the VSIX file in the explorer and install it.
+
+   ![Install Command](images/getting_started/install_command.png "Install Command")
