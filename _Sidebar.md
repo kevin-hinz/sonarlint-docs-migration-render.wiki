@@ -57,7 +57,7 @@
    - [Visual Studio Code](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-Versions-Visual-Studio-Code)
 </details>
 <!--- CONTRIBUTING--->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contributing-Overview">Contribution</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contributing-Overview">Contributing</a></summary>
 
   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contributing-Overview)
 </details>
