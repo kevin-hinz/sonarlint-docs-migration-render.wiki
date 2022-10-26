@@ -28,13 +28,15 @@
 
    - [Finding Issues](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Finding-Issues)
 
+   - [Quickfix](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Quickfix)
+
    - [Scan My Project](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Scan-My-Project)
+
+   - [Rules](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Rules)
 
    - [Security Hotspots](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Security-Hotspots)
 
    - [Taint Vulnerabilities](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Taint-Vulnerabilities)
-
-   - [Quickfix](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Quickfix)
 </details>
 <!--- TROUBLESHOOTING --->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Troubleshooting-Overview">Troubleshooting</a></summary>
