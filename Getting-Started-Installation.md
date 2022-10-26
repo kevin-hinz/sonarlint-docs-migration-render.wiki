@@ -164,6 +164,10 @@ If you want to read a more detailed explanation of the issue, we provide context
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
+You can get it directly from the VS Marketplace and it will then detect new bugs and quality issues as you code (for C#, VB.NET, JavaScript, TypeScript, C and C++).
+
+
+
 [[collapse]]
 # Visual Studio Code
 

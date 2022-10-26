@@ -26,11 +26,23 @@ Note: connected mode does not push issues to the server. Rather, its purpose is 
 
 ## HEADING 3
 
-Lorum ipsum
+FROM INTELLIJ
+
+You can connect SonarLint to SonarQube >= 7.9 or SonarCloud to aim at having consistent issues reported on both sides.
+
+Features when using Connected Mode:
+* use the same quality profile (same rules activation, parameters, severity, ...)
+* reuse some settings defined on the server (rule exclusions, analyzer parameters, ...)
+* automatically suppress issues that are marked as _Won’t Fix_ or _False Positive_ on the server
+* review a Security Hotspot by clicking on the 'Open in IDE' button on SonarQube
+* display taint vulnerabilities that have been found on the server (there is currently no local detection of those advanced issues)
+* use the same analyzers as the server, assuming they are supported in SonarLint (exception for C# and C/C++ analyzers where SonarLint keep using its embedded version)
+
+Note: Connected Mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
 Select the tab (collapsable box) below corresponding to your IDE:
 
-[[collapse]]
+[[tabbed]]
 # Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -73,7 +85,7 @@ This should open a view at the bottom, listing all connections:
 A right-click on a connection will open a contextual menu to remove or edit the connection. It can be useful for example to update the credentials if they have changed.
 
 
-[[collapse]]
+[[tabbed]]
 # IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -163,7 +175,7 @@ Observing different analysis results between SonarQube/SonarCloud and SonarLint 
 
    [Vulnerabilities raised by the Taint Analyzer (SQL Injection, ...)](https://docs.sonarqube.org/latest/analysis/security_configuration/) are issues detected in SonarQube commercial editions that are also not detected by SonarLint (rule keys starting with `javasecurity`, `phpsecurity` or `roslyn.sonaranalyzer.security.cs`). Running tainted analysis in the IDE is currently not practical mainly for performance reason.
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -278,7 +290,7 @@ The goal is to have the same issues reported in the IDE as are reported to the s
 
 ADD LINK TO PREVIOUS VERSIONS SECTION BCZ THERE IS CONTENT FOR SLVS THERE.
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

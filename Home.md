@@ -102,7 +102,6 @@ The `SonarLint.xml` file is referenced as an `AdditionalFiles` item e.g.
 ```
 
 
-
 ### What happens when SLVS binds my C# / VB.NET projects?
 
 If SLVS recognizes that the project does not reference the generated `.ruleset` file, SLVS will reference it using the following logic:

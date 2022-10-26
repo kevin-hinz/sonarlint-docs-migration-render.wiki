@@ -69,10 +69,167 @@ If the analysis is taking too long for a particular file then the analysis proce
 
 Prior to v4.22, issues were only displayed in the Error List after all rules had finished processing. As of v4.23, issues are displayed in the _Error List_ as soon as they are available. This means that most issues will appear within a few seconds. However, the status bar may still continue to display the `analyzing xxx.cpp` message for some time until all of the rules have finished processing.
 
-
 ### Analysis timeout
 By default, an analysis that has not completed within one minute will be stopped and a message logged in the _Output Window_.
 We expect such timeouts to be very rare, and probably indicates a problem in one of our analysis rules. If you do encounter timeouts when analysing files, please open an issue in the _SonarLint_ section of the [Community Forum](https://community.sonarsource.com/c/help/sl/11) and tag it with `cfamily`.
+
+
+[[collapse]]
+## Define C# or VB.NET rules for local analysis
+
+The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https://docs.microsoft.com/en-us/visualstudio/code-quality/install-roslyn-analyzers?view=vs-2019), and you can configure which rules are executed using the normal [ruleset](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-sets) mechanism in VS.
+
+### How can I configure the rules C#/VB.NET rules to use?
+
+SonarLint itself does not have any special behaviour in relation to configuring the set of Sonar C#/VB.NET to rules. The Sonar C# and VB.NET rules are implemented as Roslyn analyzers and use the standard Visual Studio features to enable and disable rules. 
+
+For VS2015 and VS2017 this means [ruleset files](https://docs.microsoft.com/en-us/visualstudio/code-quality/using-rule-sets-to-group-code-analysis-rules?view=vs-2019). VS2019+ users can use [.editorconfig files](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#set-rule-severity-in-an-editorconfig-file) instead.
+
+The simplest approach is just to reference the ruleset directly from the project and check the ruleset file in to source control. This won't have any adverse impact on machines that don't have SonarLint installed; Visual Studio will load the ruleset file, but it won't have any impact on build or in the IDE because the analyzers are not available.
+
+### How can I configure the C#/VB.NET rules to use without changing the project file or checking files in to source control?
+ 
+There are a number of ways to achieve this, depending on the version of VS you are using. Some of the possible solutions are as listed below. There may be others - see the Microsoft documentation [Customize your build](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2019) for more ideas.
+
+#### 1) Configure the rules in a .editorconfig file that is not under source control
+The Visual Studio will search up the directory tree from the solution folder to locate a .editorconfig file. Create a .editorconfig file containing the required settings and drop it in a folder above the solution that is not under source control.
+See [Set rule severity in an EditorConfig file](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#set-rule-severity-in-an-editorconfig-file) in the Microsoft documentation for more information (setting a severity to "none" will disable a rule).
+
+#### Limitations:
+* this will only work in VS2019 or later
+* it won't work if your solution already references a .editorconfig file
+
+#### 2) Add a Directory.Build.props file that references the ruleset file
+The [Directory.Build.props file](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2017) will automatically be imported by MSBuild (and by extension Visual Studio). The file can be in the project directory or any parent directory so it should be possible to put it in a folder above the project/solution that is not under source code control.
+
+Example:
+```
+<!-- Sample Directory.Build.props content -->
+<Project>
+  <PropertyGroup>
+    <CodeAnalysisRuleSet>$(MSBuildThisFileDirectory)Example.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+</Project>
+```
+
+#### Limitations:
+* this will only work on VS2017 or later.
+* it won't work if your solution has a Directory.Build.props file checked in.
+* it won't work if your solution already references a ruleset file.
+
+#### 3) Conditionally reference the ruleset file from the project, but don't check the ruleset file in to source control. The ruleset can be placed anywhere on your machine.
+
+Example:
+```
+<!-- Snippet to conditionally set the ruleset to file that might not exist on all dev machines -->
+<PropertyGroup>
+  <CodeAnalysisRuleset Condition="Exists('$(LocalAppData)\Example.ruleset')">$(LocalAppData)\Example.ruleset</CodeAnalysisRuleset>
+</PropertyGroup>
+```
+
+#### Limitations:
+* this does involve changing the project file(s), but only to add a single property.
+
+#### 4) Drop a `props` file that imports the ruleset file into the MSBuild ImportBefore folders
+Project files that use the standard Microsoft build targets will automatically import any targets files that are exist in a well-known location. You can use this feature to conditionally import a ruleset.
+
+This is similar to option (2) above but works with all versions of MSBuild.
+
+Example:
+```
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Example props file to drop in %LocalAppData%\Microsoft\MSBuild\[VERSION]\Microsoft.Common.targets\ImportBefore -->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <CodeAnalysisRuleset Condition="Exists('$(LocalAppData)\Example.ruleset')">$(LocalAppData)\Example.ruleset</CodeAnalysisRuleset>
+  </PropertyGroup>
+</Project>
+```
+
+Notes:
+* the location of the `ImportBefore` folder varies depending on the version of MSBuild, based on the following standard pattern:
+`%LocalAppData%\Microsoft\MSBuild\[VERSION]\Microsoft.Common.targets\ImportBefore`.
+The `[VERSION]` values for MSBuild 14 and 15 are `14.0` and `15.0` respectively. MSBuild 16 and latter use `Current`.
+* the `ImportBefore` folder does not exist by default so you might have to create it.
+
+#### Limitations:
+* it won't work if your project already references a ruleset file.
+* the location of the ImportBefore folder varies according to the version of MSBuild, so if you are using multiple versions of Visual Studio you will need to drop the same file in multiple locations.
+_______
+
+[[collapse]]
+## Define C, C++, JS, TS or secrets detection rules for local analysis
+
+See [Choosing which C, C++, JavaScript, TypeScript or Secrets detection rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp,-JavaScript,-TypeScript-or-Secrets-detection-rules-to-run-in-Standalone-mode)
+
+In standalone mode, it is possible to enable or disable rules, configure rule parameters, and change the reported rule severity.
+However, not all options are supported for all languages. See the table below for more information:
+
+| Language | From version | Enable/disable | Change severity | Configure rule parameters |
+|-|-|-|-|-|
+| C | 4.13 | Supported | Supported | Supported |
+| C++ | 4.13 | Supported | Supported | Supported |
+| JavaScript | 4.35 | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
+| TypeScript | 4.35 | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
+| Secrets detection | 6.4 | Supported | Not Supported | Not applicable |
+
+
+## Disabling a rule
+To disable a rule, select an instance of the rule in the Error List and click the `Disable SonarLint rule` command on the context menu:
+
+[[images/SLVS_ErrorList_DisableCFamily_v4_13.png|alt=Disable SonarLint rule menu command]]
+
+You can view and change the current rule settings by clicking the "Edit rules settings" on the SonarLint `Tools`, `Options` page:
+
+[[images/SLVS_ToolsOptions_Edit_Rules_v4_35.png|alt=Edit rules settings button on the SonarLint Tools Option page.]]
+
+When the rule settings are changed (either by using the `Disable SonarLint rule` command or by directly editing and saving the settings.json file), SonarLint will automatically re-analyse all open documents.
+
+The SonarLint Output window tab contains text output describing the processing that has taken place e.g.:
+
+[[images/SLVS_ReanalysisOutputWindow_v4_13.png|alt=SonarLint output window example text]]
+
+### settings.json file format and location
+The `settings.json` file is stored in user's roaming profile `%APPDATA%\SonarLint for Visual Studio`. It applies to all supported versions of Visual Studio. If the machine is domain-joined, then the settings file will be automatically copied to any other machine in the domain that the user logs on to.
+
+The format of the settings file is as follows:
+```
+{
+  "sonarlint.rules": {
+    "c:S1135": {
+      "level": "On",
+      "severity": "Info"
+    },
+    "cpp:S1199": {
+      "level": "Off",
+      "severity": "Minor"
+    },
+    "cpp:SingleGotoOrBreakPerIteration": {
+      "level": "On",
+      "parameters": {
+        "maxNumberOfTerminationStatements": "1"
+      },
+      "severity": "Major"
+    },
+    "javascript:S1135": {
+      "level": "Off"
+    },
+    "typescript:S1854": {
+      "level": "On"
+    }
+  }
+}
+```
+
+
+The format of the rule key in the file is `[c|cpp|javascript|typescript]:[rule id]`. The full list of rules is available at https://rules.sonarsource.com/.
+
+Valid severity values are `Blocker`, `Critical`, `Major`, `Minor` and `Info`. Changing the severity of a rule only affects the label in the `Category` column in the Error List.
+
+If the settings file does not contain an entry for a rule then the default setting for the rule in the SonarWay Quality Profile will be used.
+
+**Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored. Connected Mode is not currently for JavaScript or TypeScript - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770). It is also not available for Secrets detection rules, which are only run in the IDE and so cannot be configured on the server.
+____
 
 
 [[tabbed]]
