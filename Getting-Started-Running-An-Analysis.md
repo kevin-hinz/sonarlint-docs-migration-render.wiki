@@ -80,8 +80,7 @@ We expect such timeouts to be very rare, and probably indicates a problem in one
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-## Header 1
-
+## Header 1
 Lorum ipsum
 
 ## Analyze C and C++ code
@@ -92,7 +91,7 @@ Lorum ipsum
 
 To analyze C and C++ code, you need to _Generate a compilation database_ and be on one of the _supported enviroments_ as is described below- 
 
-## Generate a Compilation Database
+### Generate a Compilation Database
 
 [Compilation Database](https://clang.llvm.org/docs/JSONCompilationDatabase.html) is a JSON file format introduced by the LLVM project.
 It contains the compile commands used to build a project.
@@ -151,7 +150,7 @@ _____
 </p>
 </details>
 
-## Supported Environments
+### Supported Environments
 
 [[collapse]]
 <details>
@@ -196,13 +195,13 @@ _____
 </details>
 _____
 
-# Activating the Analysis
+### Activating C and C++ Analysis
 
 The analysis can be activated by simply pointing to a compilation database that describes the project to be analyzed. This can be done through a notification that pops up when a folder that contains a file named `compile_commands.json` is opened, or through the SonarLint embedded action that lists all compilation database files in the folder, or by manually assigning the `sonarlint.pathToCompileCommands` option in the settings to the full path of the compilation database.
 
 Note that the SonarLint embedded action can be used to switch the active compilation database. 
 
-# Troubleshooting
+### Troubleshooting C and C++ Analysis
 
 In case the analysis is not working or obvious false positives are raised, here are the recommended actions in order:
 
