@@ -6,6 +6,8 @@ SLUG: using-sonarlint-scan-my-project
 
 Lorum ipsum
 
+INCLUDE INFORMATION ABOUT ANALYSERS
+
 [[collapse]]
 # Eclipse
 
@@ -25,3 +27,21 @@ PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
+
+## FIRST STEPS
+
+Lorum ipsum
+
+## Specify additional analyzer properties
+
+It is possible to specify extra analyzer properties that will be used for analysis. Example:
+
+```json
+    // In project/.vscode/settings.json
+    {
+        "sonarlint.analyzerProperties": {
+            "sonar.javascript.node.maxspace": "4096"
+        }
+    }
+```
+
