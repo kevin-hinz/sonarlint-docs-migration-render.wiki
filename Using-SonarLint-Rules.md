@@ -1,4 +1,5 @@
 Page Item: Rules
+
 SLUG: using-sonarlint-rules
 
 ## HEADING 1
@@ -9,17 +10,17 @@ Lorum ipsum
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 ## Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -70,7 +71,7 @@ The rules can be enabled and disabled locally. It is not currently possible to s
 See the [rules configuration page](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp,-JavaScript,-TypeScript-or-Secrets-detection-rules-to-run-in-Standalone-mode) for more information.
 
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

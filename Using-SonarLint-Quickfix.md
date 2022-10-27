@@ -1,21 +1,22 @@
 Page Item: Quickfix
+
 SLUG: using-sonarlint-quickfix
 
 ## HEADING 1
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 ## Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -48,7 +49,7 @@ If one of the quick fixes are selected the fix will be applied automatically.
 * Quick fixes for the whole line are always shown [#2878](https://github.com/SonarSource/sonarlint-visualstudio/issues/2878)
 * When an edit elsewhere invalidates an issue quick fixes are visible till a new analysis is run. 
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

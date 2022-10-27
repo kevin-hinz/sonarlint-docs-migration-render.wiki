@@ -1,4 +1,4 @@
-Page Item: Branch Awareness
+Page Item: Branch awareness
 
 SLUG: team-features-branch-awareness
 
@@ -10,22 +10,22 @@ Lorum ipsum
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 # Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 # IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

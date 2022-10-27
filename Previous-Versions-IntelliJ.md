@@ -1,4 +1,5 @@
 Page Item: IntelliJ
+
 SLUG: previous-versions-intellij
 
 ## HEADING 1

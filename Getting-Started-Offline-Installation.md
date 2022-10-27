@@ -1,4 +1,4 @@
-Page Item: Offline Installation
+Page Item: Offline installation
 
 SLUG: getting-started-offline-installation
 

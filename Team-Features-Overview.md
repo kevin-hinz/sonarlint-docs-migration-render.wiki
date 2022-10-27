@@ -1,6 +1,6 @@
-Page Item: Working In A Team
+Page Item: Team features
 
-SLUG: working-in-a-team
+SLUG: team-features
 
 ## HEADING 1
 

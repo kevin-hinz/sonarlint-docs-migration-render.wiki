@@ -1,21 +1,22 @@
-Page Item: Finding Issues
+Page Item: Finding issues
+
 SLUG: using-sonarlint-finding-issues
 
 ## HEADING 1
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 # Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 # IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -81,7 +82,7 @@ It is not always possible to navigate to a location in the code e.g. because the
 
 
 
-[[collapse]]
+[[tabbed]]
  # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

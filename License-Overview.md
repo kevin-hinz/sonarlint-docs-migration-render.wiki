@@ -1,11 +1,12 @@
 Page Item: License
+
 SLUG: license
 
 ## License
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 # Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -14,7 +15,7 @@ Copyright 2017-2022 SonarSource.
 
 Licensed under the [GNU Lesser General Public License, Version 3.0](http://www.gnu.org/licenses/lgpl.txt)
 
-[[collapse]]
+[[tabbed]]
 # IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -23,7 +24,7 @@ Copyright 2017-2022 SonarSource.
 
 Licensed under the [GNU Lesser General Public License, Version 3.0](http://www.gnu.org/licenses/lgpl.txt)
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -33,7 +34,7 @@ Copyright 2017-2021 SonarSource.
 Licensed under the [GNU Lesser General Public License, Version 3.0](http://www.gnu.org/licenses/lgpl.txt)
 
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

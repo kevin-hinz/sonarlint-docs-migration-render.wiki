@@ -4,7 +4,7 @@ SLUG: getting-started-installation
 
 Select the tab (collapsable box) below corresponding to your IDE:
 
-[[collapse]]
+[[tabbed]]
 # Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -101,7 +101,7 @@ There is also the possibility to use the SonarLint `On-The-Fly` view to display 
 [[images/views/open_on_the_fly_view.png|alt=Open On-The-Fly view]]
 [[images/views/on_the_fly_view.png|alt=On-The-Fly view]]
 
-[[collapse]]
+[[tabbed]]
 # IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -159,7 +159,7 @@ You can hover on the highlight to get a short description of the issue.
 
 If you want to read a more detailed explanation of the issue, we provide context actions. One of them will open the detailed rule description.
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -168,7 +168,7 @@ You can get it directly from the VS Marketplace and it will then detect new bugs
 
 
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

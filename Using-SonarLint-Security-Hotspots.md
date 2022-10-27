@@ -1,11 +1,12 @@
-Page Item: Security Hotspots
+Page Item: Security hotspots
+
 SLUG: using-sonarlint-security-hotspots
 
 ## HEADING 1
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 ## Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -16,12 +17,12 @@ Starting from SonarLint Eclipse 5.7, you can open a Security Hotspot to investig
 
 See SonarQube [documentation](https://docs.sonarqube.org/latest/user-guide/security-hotspots/) for more details.
 
-[[collapse]]
+[[tabbed]]
 ## IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -61,7 +62,7 @@ In order to remove a hotspot from the list, use the right-click context menu or 
 When Visual Studio starts, SonarLint will start listening in the background for “Open in IDE” requests originating from your local browser. This listener does not require a lot of resources and should not affect your machine's performance and memory consumption in any way, nor should it interfere with your work. 
 SonarLint will try to find an available port in the range 64120-64130 inclusive. Information about the port selection will be logged in the SonarLint pane in the Output Window. If a port cannot be found then “Open in IDE” will not be handled. The port range is not configurable.
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

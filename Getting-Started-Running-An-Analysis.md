@@ -1,4 +1,4 @@
-Page Item: Running an Analysis
+Page Item: Running an analysis
 
 SLUG: getting-started-running-an-analysis
 

@@ -1,7 +1,9 @@
-Page Item: Contributing To SonarLint
+Page Item: Contributing to SonarLint
+
 SLUG: contributing
 
 ## HEADING 1
+
 
 For SonarLint support questions ("How do I?", "I got this error, why?", ...), please first read the [FAQ](https://community.sonarsource.com/t/frequently-asked-questions/7204) and then head to the [SonarSource forum](https://community.sonarsource.com/c/help/sl). There are chances that a question similar to yours has already been answered. 
 

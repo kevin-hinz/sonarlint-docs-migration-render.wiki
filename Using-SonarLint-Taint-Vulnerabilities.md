@@ -1,4 +1,5 @@
-Page Item: Taint Vulnerabilities
+Page Item: Taint vulnerabilities
+
 SLUG: using-sonarlint-taint-vunlnerabilities
 
 ## Overview
@@ -7,7 +8,7 @@ Taint vulnerabilities are a type of [security-related rules](https://docs.sonarq
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 # Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -32,7 +33,7 @@ Nevertheless, it is possible for a project to display within the IDE vulnerabili
 2. Open _Window_ > _Show View_ > _Other..._ > _SonarLint_ > _SonarLint Taint Vulnerabilities_
 3. The view should display the list of taint vulnerabilities that are present on open files.
 
-[[collapse]]
+[[tabbed]]
 # IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -53,7 +54,7 @@ Nevertheless, it is possible for a project to display within the IDE vulnerabili
 2. Open the SonarLint tool window and select the _Taint Vulnerabilities_ tab
 3. The tab should display the list of taint vulnerabilities that are present on open files.
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -107,7 +108,7 @@ If you manually close the tool window, it will no longer appear and disappear au
 
 [[images/Taint/SLVS_TaintCommand_v4_31.PNG|alt=Taint vulnerabilities tool window command]]
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
