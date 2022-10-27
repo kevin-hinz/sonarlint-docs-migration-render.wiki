@@ -1,4 +1,5 @@
 Page Item: Working In A Team
+
 SLUG: working-in-a-team
 
 ## HEADING 1
@@ -9,22 +10,22 @@ Lorum ipsum
 
 Lorum ipsum
 
-[[collapse]]
+[[tabbed]]
 ## Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 ## Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET

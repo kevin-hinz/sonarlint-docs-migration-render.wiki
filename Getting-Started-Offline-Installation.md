@@ -1,15 +1,12 @@
 Page Item: Offline Installation
+
 SLUG: getting-started-offline-installation
 
 ## HEADING 1
 
 Lorum ipsum
 
-## HEADING 2
-
-Lorum ipsum
-
-[[collapse]]
+[[tabbed]]
 # Eclipse
 
 PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -44,7 +41,7 @@ If you can't perform an online installation, you can use a SonarLint repository 
 [[WARNINGBOX]] 
 When using this method, you will *not* be notified for new updates of SonarLint.
 
-[[collapse]]
+[[tabbed]]
 # IntelliJ
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
@@ -93,12 +90,12 @@ You can hover on the highlight to get a short description of the issue.
 
 If you want to read a more detailed explanation of the issue, we provide context actions. One of them will open the detailed rule description.
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio 
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-[[collapse]]
+[[tabbed]]
 # Visual Studio Code
 
 PLACE VISUAL STUDIO CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
