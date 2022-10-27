@@ -1,6 +1,6 @@
 #### [Home](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki)
 <!--- GETTING STARTED--->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview">Getting Started</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview">Getting started</a></summary>
  
   - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Overview)
 
@@ -13,7 +13,7 @@
   - [Running an analysis](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Getting-Started-Running-An-Analysis)
 </details>
 <!--- WORKING IN A TEAM --->
-<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-Features-Overview">Team Features</a></summary>
+<details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-Features-Overview">Team features</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-Features-Overview)
 
