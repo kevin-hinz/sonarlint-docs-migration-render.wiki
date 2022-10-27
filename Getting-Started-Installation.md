@@ -108,9 +108,9 @@ PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 You can install SonarLint from the [JetBrains Plugin Repository](https://plugins.jetbrains.com/plugin/7973-sonarlint), directly available in the IDE preferences.
 
-Node.js >= 8.x is required to perform JavaScript or TypeScript analysis.
+SEE THE REQUIREMENTS PAGE FOR UP TO DATE DETAILS.
 
-Search the marketplace from the IntelliJ IDE.
+[Search the marketplace](https://plugins.jetbrains.com/search?products=androidstudio&products=appcode&products=clion&products=dataspell&products=dbe&products=go&products=idea&products=idea_ce&products=idea_edu&products=mps&products=phpstorm&products=pycharm&products=pycharm_ce&products=pycharm_edu&products=rider&products=ruby&products=webstorm&search=sonarlint) from the IntelliJ IDE.
 
 Go to **File** > **Settings**:
 
