@@ -43,7 +43,7 @@ Please also note that recent versions of SonarLint and of our analyzers require 
 
 PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
-Node.js >= 8.x is required to perform JavaScript or TypeScript analysis.
+Node.js >= 14.20 is required to perform JavaScript or TypeScript analysis (Node.js >= 16 is recommended).
 
 **NOTE: ARE THERE MORE REQUIREMENTS? THE ABOVE WAS FOUND ON THE README PAGE**
 
