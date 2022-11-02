@@ -12,20 +12,13 @@ SonarLint can be linked to SonarQube or SonarCloud instances using Connected Mod
 
 ## Using SonarLint
 
-BE CERTAIN THAT THIS TALKS ABOUT ANALYSIS
-
-### Standalone mode
-
-By default SonarLint runs in standalone mode i.e. completely independent of SonarQube/SonarCloud.
-
-### Connected Mode
-
-
+BE CERTAIN THAT THIS TALKS ABOUT ANALYSIS; WHAT'S HAPPENING IN THE BACKGROUND
 
 ## Languages Overview
 
 Lorum ipsum, lorum ipsum.
 
+## Languages
 [[tabbed]]
 ## Eclipse
 

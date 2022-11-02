@@ -1,6 +1,8 @@
-Page Item: Finding issues
+Page Item: Investigating issues
 
-SLUG: using-sonarlint-finding-issues
+SLUG: using-sonarlint-investigating-issues
+
+- formerlly _finding-issues_
 
 ## HEADING 1
 

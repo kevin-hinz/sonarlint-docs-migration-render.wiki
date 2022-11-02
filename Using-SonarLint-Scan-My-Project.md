@@ -6,7 +6,7 @@ SLUG: using-sonarlint-scan-my-project
 
 Lorum ipsum
 
-INCLUDE INFORMATION ABOUT ANALYSERS
+INCLUDE INFORMATION ABOUT: analyzers; is the VS Code content applicable to other IDEs? On-demand scan (the opposite of the on-the-fly scan); based on SonarLint capabilities, which is not the same as SonarQube.
 
 [[tabbed]]
 # Eclipse

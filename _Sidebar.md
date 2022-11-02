@@ -18,17 +18,15 @@
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-features-Overview)
 
    - [Connected Mode](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-features-Connected-Mode)
-
-   - [Branch awareness](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Team-features-Branch-awareness)
 </details>
 <!--- USING SONARLINT --->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-overview">Using SonarLint</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-overview)
 
-   - [Finding issues](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Finding-issues)
+   - [Investigating issues](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Investigating-issues)
 
-   - [Quickfix](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Quickfix)
+   - [Fixing issues](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Fixing-issues)
 
    - [Scan my project](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Using-SonarLint-Scan-my-project)
 
@@ -47,14 +45,6 @@
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-versions-Overview">Previous versions</a></summary>
 
    - [Overview](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-versions-overview)
-
-   - [Eclipse](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-versions-Eclipse)
-
-   - [IntelliJ](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-versions-IntelliJ)
-
-   - [Visual Studio](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-versions-Visual-Studio)
-
-   - [Visual Studio Code](https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Previous-versions-Visual-Studio-Code)
 </details>
 <!--- CONTRIBUTING--->
 <details><summary><a href="https://github.com/kevin-hinz/sonarlint-docs-migration-render/wiki/Contributing-overview">Contributing</a></summary>

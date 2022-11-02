@@ -2,10 +2,4 @@ Page Item: Using SonarLint
 
 SLUG: using-sonarlint-overview
 
-## HEADING 1
-
-Lorum ipsum
-
-## HEADING 2
-
-Lorum ipsum
+THIS PAGE IS A PLACEHOLDER AND WILL LIKELY BE CULLED.

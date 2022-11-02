@@ -1,10 +1,12 @@
-Page Item: Quickfix
+Page Item: Fixing Issues
 
-SLUG: using-sonarlint-quickfix
+SLUG: using-sonarlint-fixing-issues
 
 ## HEADING 1
 
 Lorum ipsum
+
+QUICKFIX IS AN EXAMPLE FEATURE
 
 [[tabbed]]
 ## Eclipse

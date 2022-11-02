@@ -2,7 +2,7 @@ Page Item: Installation
 
 SLUG: getting-started-installation
 
-Select the tab (collapsable box) below corresponding to your IDE:
+Installing SonarLint is most easily accomplished from your IDE's marketplace. Select the tab below corresponding to your IDE:
 
 [[tabbed]]
 # Eclipse
