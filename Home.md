@@ -10,7 +10,7 @@ You can install SonarLint directly from your IDE Marketplace and it will detect 
 
 SonarLint can be linked to SonarQube or SonarCloud instances using Connected Mode to provide additional features. _MORE TEXT IS NEEDED HERE_ _mention IDE specificity per language and see section for detail. For Java, JavaScript, PHP, Python and HTML work out of the box and settings can be configured for CFamily languages. Create list for better explaination._ _FOR EXAMPLE, SonarLint in VS Code supports analysis of C, C++, HTML, Java, JavaScript, PHP, Python and TypeScript._
 
-## Using SonarLint
+## How SonarLint works
 
 BE CERTAIN THAT THIS TALKS ABOUT ANALYSIS; WHAT'S HAPPENING IN THE BACKGROUND
 

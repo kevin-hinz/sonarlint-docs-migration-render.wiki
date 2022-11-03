@@ -46,7 +46,7 @@ Select the tab (collapsable box) below corresponding to your IDE:
 
 COULD BE INTEGRATED INTO THE ABOVE OVERVIEW
 
-## Branch Awareness
+# Branch Awareness
 
 Lorum ipsum
 
@@ -98,6 +98,8 @@ In the project overview, click on the highlighted drop-down list, and you will s
 ## PR analysis synchronization
 
 Currently, this feature does not support synchronization with pull request analysis.
+
+# Setting up Connected Mode
 
 [[tabbed]]
 # Eclipse
