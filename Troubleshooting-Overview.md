@@ -55,7 +55,7 @@ PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 
 In some cases, it can be useful to extract thread dumps from the running instance of IntelliJ for debugging; thread dumps often help us investigate UI freeze issues or threading problems. This article from JetBrains will help you find or generate those dumps.
 
-If the UI is still reactive, you have another alternative: select Help > Collect Logs and Diagnostic Data to create a .zip file containing one or several `threadDumps-XXX` folders. In these folders, you should find one .txt file with the current date and time that will contain the logs.
+If the UI is still reactive, you have another alternative: select **Help** > **Collect Logs and Diagnostic Data** to create a .zip file containing one or several `threadDumps-XXX` folders. In these folders, you should find one .txt file with the current date and time that will contain the logs.
 
 ## I have configured some SonarScanner properties. Are they applied to SonarLint?
 
