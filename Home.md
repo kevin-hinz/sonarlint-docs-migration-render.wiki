@@ -2,17 +2,42 @@ Page Item: Home
 
 SLUG: index
 
-## About SonarLint
+# SonarLint
 
-SonarLint is an IDE extension that helps you detect and fix quality issues as you write code. Like a spell checker, SonarLint squiggles flaws so they can be fixed before committing code. 
+SonarLint is a free and open-source IDE plugin that helps developers find and fix issues in real-time as they code, enhancing productivity and code quality, and reducing technical debt. Supporting over 20 languages and 11 IDEs, SonarLint leverages over 5,000 coding and language-specific rules to instantly highlight bugs, vulnerabilities and code smells, and provides contextual guidance on how to fix them.
 
-You can install SonarLint directly from your IDE Marketplace and it will detect new bugs and quality issues as you code. SonarLint is available for [Eclipse](https://github.com/SonarSource/sonarlint-eclipse), [IntelliJ](https://plugins.jetbrains.com/plugin/7973-sonarlint), [Visual Studio](https://github.com/SonarSource/sonarlint-visualstudio), and [Visual Studio Code](https://github.com/SonarSource/sonarlint-vscode). The languages which are supported vary between IDEs. _Please see individual descriptions for more detail_.
+Sonar’s IDE extensions are available for IntelliJ (and other JetBrains IDEs), VS Code, Visual Studio, and Eclipse and can analyze up to 25 different languages, and can be installed directly from your IDE's plugin marketplace.
 
-SonarLint can be linked to SonarQube or SonarCloud instances using Connected Mode to provide additional features. _MORE TEXT IS NEEDED HERE_ _mention IDE specificity per language and see section for detail. For Java, JavaScript, PHP, Python and HTML work out of the box and settings can be configured for CFamily languages. Create list for better explaination._ _FOR EXAMPLE, SonarLint in VS Code supports analysis of C, C++, HTML, Java, JavaScript, PHP, Python and TypeScript._
+Much like a spellchecker, SonarLint highlights problems in your code using error squiggles, provides quick fixes, and gives you detailed information about issues found in your code.
 
-## How SonarLint works
+In [Connected Mode](/Team-features-Connected-Mode), SonarLint becomes part of the full [Sonar solution](https://www.sonarsource.com/) that integrates code analysis throughout your development process from IDE to CI pipeline to DevOps platform, helping to make sure that only Clean Code makes it into your project. 
 
-BE CERTAIN THAT THIS TALKS ABOUT ANALYSIS; WHAT'S HAPPENING IN THE BACKGROUND
+## Writing clean code
+
+Writing clean code is essential to maintaining a healthy codebase. We define clean code as code that meets a certain defined standard, i.e. code that is reliable, secure, maintainable, readable, and modular, in addition to having other key attributes. This applies to all code: source code, test code, infrastructure as code, glue code, scripts, and more.
+
+Sonar's [Clean as You Code](https://docs.sonarqube.org/latest/user-guide/clean-as-you-code/) approach eliminates many of the pitfalls that arise from reviewing code at a late stage in the development process. The Clean as You Code approach uses your [quality gate](https://docs.sonarqube.org/latest/user-guide/quality-gates/) to alert/inform you when there’s something to fix or review in your [new code](https://docs.sonarqube.org/latest/project-administration/defining-new-code/) (code that has been added or changed), helping you to maintain high standards and focus on code quality.
+
+## Developing with Sonar
+
+<img src='images/Home/sonar-development-workflow.png ' alt='Sonar Development Workflow' width='800'/>
+
+The Sonar solution performs checks at every stage of the development process:
+- [SonarLint](https://www.sonarlint.org/) provides immediate feedback in your IDE as you write code so you can find and fix issues before a commit.
+- Then, SonarQube and SonarCloud analyze your pull requests before you merge them, providing another layer of protection against code issues.
+- Finally, SonarQube and SonarCloud analyze your code on each build, as part of your  CI/CD workflow and together with Sonar [Quality Gates](https://docs.sonarqube.org/latest/user-guide/quality-gates/), keep code with issues from being released to production.
+
+The Sonar solution helps you incorporate the [Clean as You Code](https://docs.sonarqube.org/latest/user-guide/clean-as-you-code/) methodology, enabling you to focus on submitting new, clean code for production, knowing that your existing code will be improved over time.
+
+Have a look at the [types of issues](https://docs.sonarqube.org/latest/user-guide/issues/) that SonarLint detects and browse a full list of [Sonar Rules and Rule Descriptions](http://rules.sonarsource.com) available for static code analysis.
+
+## Learn more
+
+Check out the entire suite of Sonar products: [SonarQube](https://www.sonarsource.com/products/sonarqube/), [SonarCloud](https://www.sonarsource.com/products/sonarcloud/), and [SonarLint](https://www.sonarsource.com/products/sonarlint/).
+
+## Staying connected
+
+You can get help in our [online community](https://www.sonarqube.org/community/).
 
 ## Languages Overview
 
