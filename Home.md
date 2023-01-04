@@ -20,7 +20,7 @@ Sonar's [Clean as You Code](https://docs.sonarqube.org/latest/user-guide/clean-a
 
 ## Developing with Sonar
 
-<img src='images/Home/sonar-development-workflow.png ' alt='Sonar Development Workflow' width='800'/>
+<img src='images/Home/sonar-development-workflow.png' alt='Sonar Development Workflow' width='800'/>
 
 The Sonar solution performs checks at every stage of the development process:
 - [SonarLint](https://www.sonarlint.org/) provides immediate feedback in your IDE as you write code so you can find and fix issues before a commit.
