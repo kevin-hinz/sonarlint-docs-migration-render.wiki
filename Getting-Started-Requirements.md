@@ -42,11 +42,26 @@ Please also note that recent versions of SonarLint and of our analyzers require 
 [[tabbed]]
 # IntelliJ
 
-PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
+SonarLint integrates with most JetBrains IDEs including IntelliJ IDEA, CLion, WebStorm, PHPStorm, PyCharm, Rider, Android Studio & RubyMine, and runs on Mac, Windows, and Linux OS.
 
-Node.js >= 14.20 is required to perform JavaScript or TypeScript analysis (Node.js >= 16 is recommended).
+SonarLint requires your IDE to be run with a JVM 11+ (this is the case for all recent JetBrains IDEs). The analysis of JavaScript and TypeScript requires Node.js >= 14.20 (Node.js >= 16 is recommended).
 
-**NOTE: ARE THERE MORE REQUIREMENTS? THE ABOVE WAS FOUND ON THE README PAGE**
+## Installing via the Marketplace
+Installation is usually completed via the IDE, directly from the JetBrains Marketplace. In IntelliJ, go to **Settings** > **Plugins** and when in the **Marketplace** tab, search for `sonarlint`. Select **Install**. When complete, you must select **Restart IDE** and confirm the **Restart** to activate the new plugin.
+
+<img src='images/Home/sonar-development-workflow.png' alt='Sonar Development Workflow' width='800'/>
+
+If SonarLint does not appear in the Marketplace when searching from within the IDE, it means that your IDE is not supported.
+
+## Offline Installation
+To install SonarLint offline, you must first download the plugin zip file from the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/7973-sonarlint). On occasion, an ad-hoc version can be built mainly for debugging purposes when a user reports a bug on our community forum.
+
+To install the zip, go to **File** > **Settings** > **Plugins**. Behind the gear wheel at the right, select **Plugin from Disk** and select the appropriate zip file to start the installation.
+
+<img src='images/Home/sonar-development-workflow.png' alt='Sonar Development Workflow' width='800'/>
+
+## Installing Rider
+There are specific requirements for Rider which are documented on the SonarLint in [Rider wiki page](https://github.com/SonarSource/sonarlint-intellij/wiki/Rider) in our GitHub repository.
 
 [[tabbed]]
 # Visual Studio 

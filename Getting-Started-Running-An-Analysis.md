@@ -18,7 +18,31 @@ PLACE ECLIPSE CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
 [[tabbed]]
 # IntelliJ
 
-PLACE INTELLIJ CONTENT HERE TO ENTERED INTO THE KONTENT.AI-SPECIFIC ASSET
+By default, new analyses are automatically triggered as you type, following a change on the code. You can disengage automatic analysis by going to **IntelliJ Settings** > **Tools** >  **SonarLint**; in the **Settings** tab, deselect **Automatically trigger analysis**.
+
+There are additional ways to trigger a SonarLint analysis in IntelliJ:
+- **On the Fly** (default): When the file is autosaved or manually saved. Issues found during the analysis are highlighted in the SonarLint view window under the **Current file** tab.
+
+- **On-Demand**: Single files can be analyzed by right-clicking over a file in the project tree, then selecting **SonarLint** > **Analyze with SonarLint**. You can also click the green arrow in the sidebar of the SonarLInt View window or, analyze all project files by right-clicking in the explorer window and selecting **Analyze with SonarLint**. At any time you can use the keyboard shortcut Cmd+Shift+S/Ctrl+Shift+S on your Mac/Windows machine to analyze all project files.
+
+- **By selection**: Use this method to get feedback on issues found in a set of files. Select one or more files in the Project Tree, then **right-click** > **SonarLint** > **Analyze with SonarLint**. The **Report** tab will open automatically in the SonarLint view window where you can view issues found in multiple files. Note that you can also click the **Analyze All Project Files** button from the **Report** tab, without having to select them from the Project Tree.
+
+To perform JavaScript or TypeScript analysis, you must set the file path to your Node.js. Go to **IntelliJ Settings** > **Tools** > **SonarLint** > **Settings** tab, and click the three dots to bring up a navigation window.
+
+In addition, it’s possible to limit the analysis using this same navigation path by selecting **Exclude from SonarLInt analysis**; more details about [File Exclusions can be found here](...). 
+
+[[callout]] [[info]]
+A custom change to the configuration such as initializing Connected Mode or when modifying your selected [rule set](...), a new analysis will be triggered because it could lead to different results.
+
+## Triggering an analysis from the Current file tab
+It is possible to trigger an analysis on demand by clicking the green arrow in the sidebar of the SonarLint view window; conversely, there is a **Cancel SonarLint Analysis** button shown in red. Also, the **Current file** tab offers a shortcut to the **Project Settings** and a **Clear SonarLint Issues** button to help manage the report of issues.
+
+## Triggering an analysis from the Report tab
+SonarLint for IntelliJ allows you to complete an analysis on all project files and an option to review issues found in other files without having to open them.
+
+From the **Report** tab of the SonarLint view window, click on the **Analyze VCS Changed Files** button to analyze files that are not yet committed but have changed since the last commit.
+
+In addition to right-clicking on the project folder to select **SonarLint** > **Analyze with SonarLint**, you can click on the folder icon in the left toolbar of the SonarLint view window to **Analyze All Project Files**. Likewise from the explorer window, entering the keyboard shortcut Cmd+Shift+S/Ctrl+Shift+S on your Mac/Windows machine will trigger an analysis on all project files and automatically open the **Reports** tab to view the report.
 
 [[tabbed]]
 # Visual Studio 
@@ -231,71 +255,7 @@ If the settings file does not contain an entry for a rule then the default setti
 **Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored. Connected Mode is not currently for JavaScript or TypeScript - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770). It is also not available for Secrets detection rules, which are only run in the IDE and so cannot be configured on the server.
 ________________________________________________________________________
 
-[[collapse]]
-# Connected Mode for C# and VB projects
 
-## What configuration does SLVS add to my C#/VB.NET projects when binding to a SonarQube/SonarCloud server?
-
-When binding to SonarQube/SonarCloud, SLVS generates configuration files that are needed for Sonar C# and Sonar VB.NET analyzers. 
-The following configuration files are generated for each language:
-* a `.ruleset` file that contains the rules configuration corresponding to the Quality Profile (See the Microsoft documentation for [Rule sets](https://docs.microsoft.com/en-us/visualstudio/code-quality/using-rule-sets-to-group-code-analysis-rules?view=vs-2019))
-* a `SonarLint.xml` file which contains the rules parameters for Sonar C# and Sonar VB.NET analyzers.
-
-The configuration files are located under the `.sonarlint` folder in your solution directory.
-
-Each non-test project under your solution needs to reference all of these files in order to be considered as “correctly bound”. If one of the configuration files is not referenced, the project is considered as unbound and SLVS will prompt you to bind it.
-
-### How does SLVS recognize that the configuration files are referenced?
-
-The generated ruleset is specified in the `CodeAnalysisRuleSet` property e.g.
-```
-<PropertyGroup>
-  <CodeAnalysisRuleSet>path-to-generated-ruleset.ruleset</CodeAnalysisRuleSet>
-</PropertyGroup>
-```
-
-The `SonarLint.xml` file is referenced as an `AdditionalFiles` item e.g.
-```
-<ItemGroup>
-  <AdditionalFiles Include="..\.sonarlint\{language}\SonarLint.xml" />
-</ItemGroup>
-```
-
-
-## What happens when SLVS binds my C# / VB.NET projects?
-
-If SLVS recognizes that the project does not reference the generated `.ruleset` file, SLVS will reference it using the following logic:
-
-If the project has no `CodeAnalysisRuleSet` properties, SLVS will create one and point to the generated `.ruleset` file. So your project will look like this:
-```
-<PropertyGroup>
-  <CodeAnalysisRuleSet>path-to-generated-ruleset.ruleset</CodeAnalysisRuleSet>
-</PropertyGroup>
-```
-If the project has a `CodeAnalysisRuleSet` property that points to a `.ruleset` file that is located under the project’s directory, SLVS will amend that ruleset to reference the generated `.ruleset` file. So your project’s ruleset file will look like this:
-```
-<?xml version="1.0" encoding="utf-8"?>
-<RuleSet Name="My ruleset" Description="test" ToolsVersion="16.0">
-  <Include Path="path-to-generated-ruleset.ruleset" Action="Default" />
-  ...
-```
- If the project has a `CodeAnalysisRuleSet` property that points to a `.ruleset` file that is not located under the project’s directory, SLVS will create a new `.ruleset` file and place it under your project’s directory. The new ruleset file references your previous ruleset and Sonar’s generated `.ruleset` file. So the new ruleset file will look like this:
-```
-<?xml version="1.0" encoding="utf-8"?>
-<RuleSet Name="SonarQube - Sonar way" ToolsVersion="14.0">
-  <Include Path="path-to-generated-ruleset.ruleset" Action="Default" />
-  <Include Path="path-to-your-other-ruleset.ruleset" Action="Default" />
-</RuleSet>
-``` 
-
-## Can I customize how my projects are configured?
-
-Yes. The initial binding described above will correctly configure your projects, but you are free to modify this using the standard capabilities of MSBuild e.g. using a `Directory.Build.props` file, or putting the references in a common targets file that is included in the appropriate projects.
-
-FYI the SonarLint for Visual Studio solution in this repo uses a `Directory.Build.props` file ([see here](https://github.com/SonarSource/sonarlint-visualstudio/blob/master/Directory.Build.props#L3)). It does not contain any project-level rulesets or settings.
-
-See [our documentation](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C%23-or-VB.NET-rules-to-run-in-Standalone-mode) on how to configure a reference to project rulesets, and [Microsoft’s documentation](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2019) for customizing your build.
-________________________________________________________________________
 
 [[tabbed]]
 # Visual Studio Code
