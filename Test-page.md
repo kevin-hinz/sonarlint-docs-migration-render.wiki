@@ -1,6 +1,7 @@
 # Supported languages
 
 | Language | Description | IntelliJ IDEA & Android Studio | CLion | Rider | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
 | C# |  |  | ✅ |  |  |
 | C/C++ |  | ✅ |  |  |  |
 | CSS | ✅ |  |  | ✅ | ✅ |
