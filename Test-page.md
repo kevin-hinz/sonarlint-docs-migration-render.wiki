@@ -1,7 +1,7 @@
 # Supported languages
 
 | Language  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
-| :--- | :---: | :---: | :---: | :---: |
+| :----- | :-----: | :-----: | :-----: | :-----: |
 | [C# rules](https://rules.sonarsource.com/csharp) |  |  | ✅ |  |
 | [C++ rules](https://rules.sonarsource.com/cpp) |  | ✅ |  |  |
 | [CSS rules](https://rules.sonarsource.com/css)S | ✅ |  | ✅ | ✅ |
