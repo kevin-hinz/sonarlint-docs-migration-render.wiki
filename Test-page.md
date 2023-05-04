@@ -2,19 +2,19 @@
 
 | Language  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
 | :----- | :-----: | :-----: | :-----: | :-----: |
-| [C# rules](https://rules.sonarsource.com/csharp) |  |  | ✅ |  |
-| [C++ rules](https://rules.sonarsource.com/cpp) |  | ✅ |  |  |
-| [CSS rules](https://rules.sonarsource.com/css)S | ✅ |  | ✅ | ✅ |
-| [Go rules](https://rules.sonarsource.com/go) |  |  |  | ✅ (GoLand) |
-| [HTML rules](https://rules.sonarsource.com/html) | ✅ |  | ✅ | ✅ |
-| [Java rules](https://rules.sonarsource.com/java) | ✅ |  |  |  |
-| [JavaScript rules](https://rules.sonarsource.com/javascript) | ✅ |  | ✅ | ✅ |
-| [Kotlin rules](https://rules.sonarsource.com/kotlin) | ✅ |  |  | ✅ |
-| [PHP rules](https://rules.sonarsource.com/php) | ✅ |  |  | ✅ |
-| [Python rules](https://rules.sonarsource.com/python) | ✅ |  |  | ✅ |
-| [Ruby rules](https://rules.sonarsource.com/ruby) | ✅ |  |  | ✅ |
-| [TypeScript rules](https://rules.sonarsource.com/typescript) | ✅ |  | ✅ | ✅ |
-| [XML rules](https://rules.sonarsource.com/xml) | ✅ |  |  | ✅ |
+| [C#](https://rules.sonarsource.com/csharp) |  |  | ✅ |  |
+| [C++](https://rules.sonarsource.com/cpp) |  | ✅ |  |  |
+| [CSS](https://rules.sonarsource.com/css) | ✅ |  | ✅ | ✅ |
+| [Go](https://rules.sonarsource.com/go) |  |  |  | ✅ (GoLand) |
+| [HTML](https://rules.sonarsource.com/html) | ✅ |  | ✅ | ✅ |
+| [Java](https://rules.sonarsource.com/java) | ✅ |  |  |  |
+| [JavaScript](https://rules.sonarsource.com/javascript) | ✅ |  | ✅ | ✅ |
+| [Kotlin](https://rules.sonarsource.com/kotlin) | ✅ |  |  | ✅ |
+| [PHP](https://rules.sonarsource.com/php) | ✅ |  |  | ✅ |
+| [Python](https://rules.sonarsource.com/python) | ✅ |  |  | ✅ |
+| [Ruby](https://rules.sonarsource.com/ruby) | ✅ |  |  | ✅ |
+| [TypeScript](https://rules.sonarsource.com/typescript) | ✅ |  | ✅ | ✅ |
+| [XML](https://rules.sonarsource.com/xml) | ✅ |  |  | ✅ |
 
 In addition, SonarLint for IntelliJ supports the IaC domains for: 
 
