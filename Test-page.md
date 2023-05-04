@@ -20,9 +20,9 @@ In addition, SonarLint for IntelliJ supports the IaC domains for:
 
 | Language  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
 | :-------- | :---: | :---: | :---: | :---: |
-| [Cloud formation](https://rules.sonarsource.com/cloudformation) | ✅ |  |  |
+| [Cloud formation](https://rules.sonarsource.com/cloudformation)| ✅ |  |  |
 | [Docker](https://rules.sonarsource.com/docker) | ✅ |  |  |
-| [Kubernetes](https://rules.sonarsource.com/kubernetes) | ✅ |  |  |
+| [Kubernetes](https://rules.sonarsource.com/kubernetes)| ✅ |  |  |
 | [Terraform](https://rules.sonarsource.com/terraform) | ✅ |  |  |
 
 
