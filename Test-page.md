@@ -1,6 +1,6 @@
 # Supported languages
 
-| Language rules  | Description   | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
+| Language  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [C# rules](https://rules.sonarsource.com/csharp) |  |  | ✅ |  |  |
 | [C++ rules](https://rules.sonarsource.com/cpp) |  | ✅ |  |  |  |
@@ -18,7 +18,7 @@
 
 In addition, SonarLint for IntelliJ supports the IaC domains for: 
 
-| Language  | Description   | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
+| Language  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [Cloud formation](https://rules.sonarsource.com/cloudformation) |  | ✅ |  |  |  |
 | [Docker](https://rules.sonarsource.com/docker) |  | ✅ |  |  |  |
