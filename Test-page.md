@@ -1,6 +1,9 @@
 &delta
+
 &euro
+
 &info
+
 
 > **Note**
 >
