@@ -1,3 +1,7 @@
+&delta
+&euro
+&info
+
 > **Note**
 >
 > The SonarLint documentation has moved! 
