@@ -1,8 +1,33 @@
 > **Note**
 >
-> In most cases, intellij-plugin-verifier will be used via `runPluginVerifier` task from Gradle IntelliJ Plugin, see [Integration](#integration).
+> The SonarLint documentation has moved! 
+> The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
+> This wiki will no longer be updated.
 
 
+{% note %}
+
+**Note:** The SonarLint documentation has moved! 
+The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
+This wiki will no longer be updated...
+
+{% endnote %}
+
+{% note %}
+
+**Warning:** The SonarLint documentation has moved! 
+The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
+This wiki will no longer be updated...
+
+{% endnote %}
+
+{% note %}
+
+**Danger:** The SonarLint documentation has moved! 
+The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
+This wiki will no longer be updated...
+
+{% endnote %}
 
 # Supported languages
 
