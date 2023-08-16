@@ -4,9 +4,8 @@
 > The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
 > This wiki will no longer be updated.
 
-> **Warning**
->
-> The SonarLint documentation has moved! 
+> ℹ️ **Warning**
+> The SonarLint documentation has moved! 🔵 🔘 ❇️ 
 > The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
 > This wiki will no longer be updated.
 
