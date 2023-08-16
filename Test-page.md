@@ -1,10 +1,10 @@
-> # ⓘ **Note**
+> # ⓘ **ATTN**
 >
-> The SonarLint documentation has a new home! Please see [this link](https://docs.sonarsource.com/sonarlint/) 
+> The SonarLint documentation has a new home! [This hyperlink](https://docs.sonarsource.com/sonarlint/) will take you to the correct location for [page name].
 >
 > All the SonarLint Documentation pages have been integrated and now live under one domain. More information has been posted to the [Sonar Community Forum](https://community.sonarsource.com/t/the-sonarlint-documentation-has-a-new-home/97308).
 >
-> This wiki will no longer be updated. **The last version covered by this wiki is: SonarLint for ______ vX.X**
+> **NOTE**: This wiki page will no longer be updated. The last version covered by this wiki is: **SonarLint for ______ vX.X**
 
 ---
 
