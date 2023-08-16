@@ -1,31 +1,12 @@
-&delta
-
-&euro
-
-&info
-
-
-> **Note**
+> # ⓘ **Note**
 >
-> The SonarLint documentation has moved! 
-> The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
-> This wiki will no longer be updated.
+> The SonarLint documentation has a new home! Please see [this link](https://docs.sonarsource.com/sonarlint/) 
+>
+> All the SonarLint Documentation pages have been integrated and now live under one domain. More information has been posted to the [Sonar Community Forum](https://community.sonarsource.com/t/the-sonarlint-documentation-has-a-new-home/97308).
+>
+> This wiki will no longer be updated. **The last version covered by this wiki is: SonarLint for ______ vX.X**
 
-> ℹ️ **Warning**
-> The SonarLint documentation has moved! 🔵 🔘 ❇️ 
-> The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
-> This wiki will no longer be updated.
-
-> [!NOTE]
-> Highlights information that users should take into account, even when skimming.
-
-> [!IMPORTANT]
-> Crucial information necessary for users to succeed.
-
-> [!WARNING]
-> Critical content demanding immediate user attention due to potential risks.
-
-
+---
 
 # Supported languages
 
