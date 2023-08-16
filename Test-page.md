@@ -1,3 +1,9 @@
+> **Note**
+>
+> In most cases, intellij-plugin-verifier will be used via `runPluginVerifier` task from Gradle IntelliJ Plugin, see [Integration](#integration).
+
+
+
 # Supported languages
 
 | Language &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
