@@ -9,29 +9,16 @@
 > The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
 > This wiki will no longer be updated.
 
-{% note %}
+> [!NOTE]
+> Highlights information that users should take into account, even when skimming.
 
-**Note:** The SonarLint documentation has moved! 
-The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
-This wiki will no longer be updated...
+> [!IMPORTANT]
+> Crucial information necessary for users to succeed.
 
-{% endnote %}
+> [!WARNING]
+> Critical content demanding immediate user attention due to potential risks.
 
-{% note %}
 
-**Warning:** The SonarLint documentation has moved! 
-The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
-This wiki will no longer be updated...
-
-{% endnote %}
-
-{% note %}
-
-**Danger:** The SonarLint documentation has moved! 
-The content on this page has moved to a new home. Please see [this link](https://docs.sonarsource.com/sonarlint/)
-This wiki will no longer be updated...
-
-{% endnote %}
 
 # Supported languages
 
