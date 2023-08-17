@@ -1,11 +1,13 @@
 > # ⓘ **ATTN**
 >
-> The SonarLint documentation has a new home! [This hyperlink](https://docs.sonarsource.com/sonarlint/) will take you to the correct location for [page name].
->
-> All the SonarLint Documentation pages have been integrated and now live under one domain. More information has been posted to the [Sonar Community Forum](https://community.sonarsource.com/t/the-sonarlint-documentation-has-a-new-home/97308).
->
-> **NOTE**: This wiki page will no longer be updated. The last version covered by this wiki is: **SonarLint for ______ vX.X**
 
+>The SonarLint documentation has moved! Please visit https://docs.sonarsource.com/sonarlint/xxxxxxxx/ to have a look at the new documentation website. We’ve improved the documentation as a whole, integrated the four SonarLint IDE extension docs together, and moved everything under the sonarsource.com domain to share a home with the SonarQube docs (SonarCloud to come in Q3 of 2023).
+>
+>More specifically, the content on this page now lives here: https://docs.sonarsource.com/sonarlint/xxxxxxxx/yyyyyyyy 
+>
+>These GitHub wikis will no longer be updated after the next release but no worries, we’ll keep them around for a while for those running previous versions of **SonarLint for XXXXXX**
+>
+>
 ---
 
 # Supported languages
