@@ -4,7 +4,7 @@
 >
 >More specifically, the content on this page now lives here: https://docs.sonarsource.com/sonarlint/xxxxxxxx/yyyyyyyy 
 >
->These GitHub wikis will no longer be updated after the next release but no worries, we’ll keep them around for a while for those running previous versions of **SonarLint for vX.XX**
+>These GitHub wikis will no longer be updated after XX.XX.2023 but no worries, we’ll keep them around for a while for those running previous versions of **SonarLint for _____ vX.XX**
 >
 >
 ---
