@@ -1,11 +1,10 @@
 > # ⓘ **ATTN**
 >
-
 >The SonarLint documentation has moved! Please visit https://docs.sonarsource.com/sonarlint/xxxxxxxx/ to have a look at the new documentation website. We’ve improved the documentation as a whole, integrated the four SonarLint IDE extension docs together, and moved everything under the sonarsource.com domain to share a home with the SonarQube docs (SonarCloud to come in Q3 of 2023).
 >
 >More specifically, the content on this page now lives here: https://docs.sonarsource.com/sonarlint/xxxxxxxx/yyyyyyyy 
 >
->These GitHub wikis will no longer be updated after the next release but no worries, we’ll keep them around for a while for those running previous versions of **SonarLint for XXXXXX**
+>These GitHub wikis will no longer be updated after the next release but no worries, we’ll keep them around for a while for those running previous versions of **SonarLint for vX.XX**
 >
 >
 ---
