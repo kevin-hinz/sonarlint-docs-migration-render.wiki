@@ -86,3 +86,5 @@ Simply select an issue in the SonarLint view or choose SonarLint: Show rule desc
 [[insert IMAGE and/or GIF here]]
 
 SonarLint for IntelliJ supports syntax highlighting. In addition, users are able to visualize a diff view for the non & compliant code sample which should help you fix your issue.
+
+Some small change.
